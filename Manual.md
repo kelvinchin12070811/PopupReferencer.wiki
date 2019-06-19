@@ -26,7 +26,7 @@ from File Explorer and drop it into the window of the utility.
 Besides, Popup Referencer also support images that served online with http or https, other network protocal
 are not supported.
 
-![online img]()
+![online img](imgs/drag_browser.gif)
 
 ## Popups
 Popups are the window or frame that place it self on the top most of the screen, Popups is the frames that
@@ -98,27 +98,27 @@ Popup support a series of actions, this actions are listed in the right click co
 
 All of the popups support the following actions:
  1. Minimize popup - Minimize the popup to task bar.
- * Close - Close the popup
+ 2. Close - Close the popup
 
 ![spopup_context](imgs/context_spopup.jpg)<br>
 _Right click context menu of Simple Popup_
 
 Advance Popup supprot more actions as bellow:
  1. Zoom - Scale image up or down.
- * Rotate - Rotate image clockwise or counter clockwise.
- * Grid - Apply grid or remove grid overlay of the image.
- * Flip - Flip the image horizontally or vertically.
- * Reset all - Reset entire canvas.
+ 2. Rotate - Rotate image clockwise or counter clockwise.
+ 3. Grid - Apply grid or remove grid overlay of the image.
+ 4. Flip - Flip the image horizontally or vertically.
+ 5. Reset all - Reset entire canvas.
 
 ![spopup_context](imgs/context_apopup.jpg)<br>
 _Right click context menu of Advance Popup_
 
 Besides, Popups also support shortcut keys:
  1. Esc/Alt + F4 - Close Popup
- * *Left mouse button - Pan canvas
- * *Ctrl + Mouse wheel motion - Zoom in or out canvas
- * *Shift + Mouse wheel motion - Rotate canvas
- * *Shift + Alt + Mouse wheel motion - Rotate canvas with faster speed
+ 2. *Left mouse button - Pan canvas
+ 3. *Ctrl + Mouse wheel motion - Zoom in or out canvas
+ 4. *Shift + Mouse wheel motion - Rotate canvas
+ 5. *Shift + Alt + Mouse wheel motion - Rotate canvas with faster speed
 
 _Note: * -> Advance Popup only_
 
@@ -127,8 +127,8 @@ _Note: * -> Advance Popup only_
 Popup referencer support some of the common image formats which are listed as bellow
 
  1. JPEG/JPG
- * PNG
- * GIF
+ 2. PNG
+ 3. GIF
 
 Note: Popup Referencer has poor support on SVG therefore is not listed
 
@@ -138,4 +138,4 @@ Settings allow user to configure the utility, the avaliable options are listed a
 
  1. Enable high DIP scalling - Auto scale up the ui on higher dpi display, turn it off if encounter any
  problem on display.
- * Language - Display language of the utility.
+ 2. Language - Display language of the utility.

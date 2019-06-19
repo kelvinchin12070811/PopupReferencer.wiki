@@ -4,7 +4,7 @@ Popup Referencer is an utility that help to pin the required reference images on
 an experiment of [Kelvin's Application Laboratory](https://kelvinchin12070811.gitlab.io) which created for
 leraning purpose.
 
-Read the [manual](Manual.md) to get started with the utility.
+Read the [manual](Manual) to get started with the utility.
 
 ## License
 
